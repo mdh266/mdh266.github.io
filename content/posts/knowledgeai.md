@@ -2,8 +2,7 @@
 authors = ["Mike Harmon"]
 title = "Knowledge & Meaning In The Age Of AI"
 date = "2026-11-25"
-tags = [
-]
+tags = ["AI", "Math"]
 series = ["AI"]
 aliases = ["migrate-from-jekyl"]
 +++
