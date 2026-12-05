@@ -11,11 +11,11 @@ The primary languages, libraries, frameworks and platforms I've used through out
 
 **Data Engineering:** Pandas, Spark, Hive, Hadoop, Snowflake, BigQuery, Airflow
 
-**Databases:**  Postgres, SQL Server, MongoDB, Pinecone
+**Databases:**  PostgreSQL, SQL Server, SQLite, MongoDB, Pinecone
 
 **Software Engineering:** Flask, FastAPI, PyTest, ScalaTest, Maven, CMake
 
-**MLOps & Observability:** MLflow, LangSmith
+**MLOps & Observability:** MLflow, LangSmith, DataDog
 
 **Cloud & DevOps:** Google Cloud, Docker, Git, GitHub Actions, ArgoCD, Terraform 
 
